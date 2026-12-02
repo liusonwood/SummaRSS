@@ -5,7 +5,23 @@
     <link>https://github.com/liusonwood/rss_ai_summarise</link>
     <description>由 AI 自动生成的文章全文摘要</description>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/liusonwood/SummaRSS/main/summary_feed.xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 12:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:28:39 +0000</lastBuildDate>
+    <item>
+      <title>AI 简报 - 9To5Mac - 2026-12-03</title>
+      <link>https://github.com/liusonwood/SummaRSS?item=9To5Mac-20261202182839</link>
+      <description>&lt;div&gt;&lt;p&gt;摘要生成失败：API 调用多次重试均告失败。&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">ai-summary-9To5Mac-20261202182839</guid>
+      <pubDate>Wed, 02 Dec 2026 18:28:39 +0000</pubDate>
+      <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
+    </item>
+    <item>
+      <title>AI 简报 - Ycombinator - 2026-12-03</title>
+      <link>https://github.com/liusonwood/SummaRSS?item=Ycombinator-20261202182839</link>
+      <description>&lt;div&gt;&lt;p&gt;摘要生成失败：API 调用多次重试均告失败。&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">ai-summary-Ycombinator-20261202182839</guid>
+      <pubDate>Wed, 02 Dec 2026 18:28:39 +0000</pubDate>
+      <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
+    </item>
     <item>
       <title>AI 简报 - 9To5Mac - 2026-12-01</title>
       <link>https://github.com/liusonwood/SummaRSS?item=9To5Mac-20261201124328</link>
@@ -189,22 +205,6 @@
       <guid isPermaLink="false">ai-summary-9To5Mac-20261119111405</guid>
       <pubDate>Thu, 19 Nov 2026 11:14:05 +0000</pubDate>
       <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
-    </item>
-    <item>
-      <title>AI 简报 - News - 2026-11-19</title>
-      <link>https://github.com/liusonwood/summarss?item=News-20261119111405</link>
-      <description>&lt;div&gt;&lt;strong&gt;[安全漏洞]&lt;/strong&gt;&lt;br/&gt;• Ruby 披露严重漏洞 &lt;strong&gt;ruby2ßhell&lt;/strong&gt;：在标准 Rails 等常见框架的默认配置下，攻击者无需认证即可通过网络触达，并可利用一字节堆溢出实现远程代码执行。ISO-8859、Windows-125x 等单字节编码在转换 ß 时边界检查不足，输入包含 21 个 ß 即可使输出缓冲区溢出 1 字节；问题自 Ruby 2.4.0 起存在，&lt;strong&gt;UTF-8 不受影响&lt;/strong&gt;。修复版本为 &lt;strong&gt;3.3.14、3.4.13 和 4.0.10&lt;/strong&gt;，公告编号 GHSA-34m4-m9fh-gqp5，CVE 尚待分配；概念验证代码计划在预留一周升级时间后公开。&lt;br/&gt;&lt;br/&gt;&lt;strong&gt;[AI 产业与治理]&lt;/strong&gt;&lt;br/&gt;• &lt;strong&gt;Anthropic 将 IPO 定价为每股 83 美元&lt;/strong&gt;，本次发行共 980,000,000 股 A 类普通股，其中 956,351,354 股由公司出售。股票预计于 &lt;strong&gt;2026 年 11 月 19 日&lt;/strong&gt;以代码 &lt;strong&gt;ANT&lt;/strong&gt; 在纳斯达克全球精选市场开始交易，11 月 20 日完成交割；承销商另有 30 天、最多 147,000,000 股的超额配售选择权。&lt;br/&gt;• Axelera AI 公布 &lt;strong&gt;Titania&lt;/strong&gt; 推理芯片架构，首次让其数字存内计算原生支持 FP8、FP4，并在每个 AI 核心中配置 RISC-V 编排与向量核心。双 chiplet SiP 功耗 400W、FP8 峰值算力 2.5 PFLOPS；8 个 SiP 组成的 4U 风冷 AX8 服务器标称 20 PFLOPS、1TB LPDDR6、功耗约 6kW。公司计划 &lt;strong&gt;2027 年第三季度开始生产&lt;/strong&gt;，已获超过 3 亿美元确认承诺；但芯片尚未流片，每瓦吞吐和 TCO 优势均来自公司模拟，规模出货预计到 2028 年。&lt;br/&gt;• &lt;strong&gt;Google DeepMind 英国全职员工正在跨部门组织工会&lt;/strong&gt;，希望加强员工对 AI 军事、武器和监控用途的监督，并通过民主程序确定优先事项与诉求。组织者将动因指向 Google 修改 2018 年 AI 原则、弱化不开发 AI 武器及侵权监控技术的承诺，以及持续签署相关合同；文中未披露参与人数或正式工会承认进展。&lt;br/&gt;&lt;br/&gt;&lt;strong&gt;[存储市场]&lt;/strong&gt;&lt;br/&gt;• 存储价格预测出现分化：&lt;strong&gt;SSD 价格可能从 2027 年下半年开始缓慢回落，机械硬盘则可能要到 2028 年&lt;/strong&gt;。ComputerBase 在 2026 年 9 月 16 日的德国零售价格样本显示，硬盘和 SSD 均价较 2025 年 9 月危机前分别高 &lt;strong&gt;134% 和 129%&lt;/strong&gt;，均创新高，但月涨幅已缩小至几个百分点。TrendForce 预计 NAND 短缺将在 2027 年下半年结束；硬盘方面，Seagate 大部分数据中心产能已分配至 2028 年，且 Seagate 与 Western Digital 均无新建工厂计划，因此文章判断 2024 年的价格水平短期难以恢复。&lt;br/&gt;&lt;br/&gt;&lt;strong&gt;[开发语言与基础架构]&lt;/strong&gt;&lt;br/&gt;• &lt;strong&gt;PHP 8.6 计划于 2026 年 11 月 19 日发布&lt;/strong&gt;。主要新增部分函数应用，可通过 `?` 和 `...` 预置部分参数并返回 Closure；`Time\Duration` 提供纳秒精度、超过 250 年范围且独立于时区的时间间隔；`Io\Poll` 基于 epoll、kqueue、event ports 或 WSAPoll 实现可扩展 I/O 多路复用。此外还包括 `clamp()`、`SortDirection` 枚举及 `readonly` 属性默认值。&lt;br/&gt;• Kite 交易平台团队基于 SQLite 构建分片、分布式 blob 存储 &lt;strong&gt;Blobasaur&lt;/strong&gt;。团队称，在约 2000 万客户的平台上，几 KB 至数 MB 的 JSON blob 已能在通用硬件上实现每秒数千次读写，并保持个位数毫秒延迟。它用于替代停止维护、只能单节点运行且曾迫使团队设置 1MB blob 上限的 SSDB；测试中的 ScyllaDB、PostgreSQL 和 SeaweedFS 则分别在大 blob 性能、磁盘效率、覆盖写膨胀或逐 blob TTL 方面不满足需求。&lt;br/&gt;• Mastra 团队开源智能体维护系统 &lt;strong&gt;Factory&lt;/strong&gt;，本质上是一个可在 Slack 中通过 @ 触发的智能体看板，结合持久会话、记忆、公司知识库和云沙箱执行维护任务，可用 `npm create factory` 自托管。团队称 Mastra 周下载量接近 400 万；上周 Factory 开立并合并 &lt;strong&gt;238 个 PR&lt;/strong&gt;，人类同期合并 630 个。团队同时已停止接受外部代码贡献，改为要求提交详细的问题复现。&lt;br/&gt;• 一项 Linux &lt;strong&gt;zram 内存压缩&lt;/strong&gt;实践中，32GB 机器在打开大量 Firefox 标签页后，zram 中 5.7G 数据仅占用 1.7G 内存，压缩比为 &lt;strong&gt;1:3.35&lt;/strong&gt;。代价是额外 CPU 开销和部分进程延迟；Fedora、Pop!_OS 默认启用，Ubuntu 未默认启用，Amazon Linux 仅在较小型虚拟机上默认开启。&lt;br/&gt;&lt;br/&gt;&lt;strong&gt;[开放数据归档]&lt;/strong&gt;&lt;br/&gt;• 一份第三方归档保存了基本停产的 Logitech Harmony 遥控器红外数据库，涵盖约 &lt;strong&gt;27.6 万个设备、7900 家厂商、1330 万条命令和 684 个协议定义&lt;/strong&gt;。数据全部为可离线使用的 JSON，保留原始 Harmony 键码、可发送的 Pronto Hex，以及设备时序、电源和输入切换方式。由于 79% 的设备共享完全相同的命令集，去重存储将目录从约 5.8GB 降至 0.8GB；作者说明使用 AI 辅助整理，并在 20261110 发布附件中提供未过滤的原始抓取数据。&lt;br/&gt;&lt;br/&gt;&lt;strong&gt;[互联网史]&lt;/strong&gt;&lt;br/&gt;• &lt;strong&gt;1997 年 1 月，汤加通过 C 波段卫星链路发出首个 ping 并收到回复&lt;/strong&gt;，由此获得首条永久 IP 互联网连接，初始速率为 &lt;strong&gt;64 kb/s&lt;/strong&gt;。此前的传真和 UUCP 邮件均通过模拟电话线路与调制解调器传输；项目使用运行 RedHat 3.0.3 的服务器和 Cisco 2501 路由器。此前，`.TO` 国家域名已于 1995 年由 Jon Postel 授权给项目参与者，DNS 服务于 1996 年 4 月运行。&lt;/div&gt;</description>
-      <guid isPermaLink="false">ai-summary-News-20261119111405</guid>
-      <pubDate>Thu, 19 Nov 2026 11:14:05 +0000</pubDate>
-      <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
-    </item>
-    <item>
-      <title>AI 简报 - 9To5Mac - 2026-11-19</title>
-      <link>https://github.com/liusonwood/summarss?item=9To5Mac-20261119042849</link>
-      <description>&lt;div&gt;摘要生成失败：API 调用多次重试均告失败。&lt;/div&gt;</description>
-      <guid isPermaLink="false">ai-summary-9To5Mac-20261119042849</guid>
-      <pubDate>Thu, 19 Nov 2026 04:28:49 +0000</pubDate>
-      <dc:creator>@makers/deepseek-v4-pro</dc:creator>
     </item>
   </channel>
 </rss>
