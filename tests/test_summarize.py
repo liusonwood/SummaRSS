@@ -138,7 +138,7 @@ class TestDedupTracker:
         assert generate_content_id(url_legacy) in tracker.legacy_ids
         assert tracker.is_fetched(url_legacy, "rss:https://any.com")
 
-    def test_is_fetched_and_mark_as_fetched(self, tmp_path):
+    def test_is_fetched_and_stage_snapshot(self, tmp_path):
         data_file = str(tmp_path / "processed.txt")
         tracker = DedupTracker(data_file)
         source = "rss:test_feed"
@@ -147,7 +147,8 @@ class TestDedupTracker:
         assert not tracker.is_fetched(url, source)
         assert not tracker.is_fetched("", source)
 
-        tracker.mark_as_fetched(url, source)
+        tracker.stage_source_snapshot(source, [url])
+        tracker.save()
         assert tracker.is_fetched(url, source)
         assert not tracker.is_fetched(url, "rss:other_feed")
         assert generate_content_id(url) in tracker.fetched_ids
@@ -195,7 +196,7 @@ class TestDedupTracker:
     def test_clear(self, tmp_path):
         data_file = str(tmp_path / "processed.txt")
         tracker = DedupTracker(data_file)
-        tracker.mark_as_fetched("https://example.com/1", "rss:src")
+        tracker.stage_source_snapshot("rss:src", ["https://example.com/1"])
         tracker.save()
         assert os.path.exists(data_file)
 
@@ -363,7 +364,11 @@ class TestFetchRSSItems:
     def test_fetch_rss_items_skips_already_fetched(self, tmp_path):
         tracker = DedupTracker(str(tmp_path / "processed.txt"))
         source_url = "https://example.com/feed.xml"
-        tracker.mark_as_fetched("https://example.com/article-1", DedupTracker.make_source_key(source_url))
+        tracker.stage_source_snapshot(
+            DedupTracker.make_source_key(source_url),
+            ["https://example.com/article-1"],
+        )
+        tracker.save()
 
         with patch("urllib.request.urlopen") as mock_urlopen, \
              patch("summarize.fetch_article_html", return_value=b"<html><body>Test</body></html>"), \

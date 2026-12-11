@@ -112,7 +112,6 @@ class DedupTracker:
         self._pending_snapshots: Dict[str, Set[str]] = {}
         self._pending_snapshot_stats: Dict[str, dict] = {}
         self.fetched_ids: Set[str] = set()
-        self.new_ids: Set[str] = set()
         self._session_new_ids: Set[str] = set()
         self._session_snapshot_added = 0
         self._session_snapshot_removed = 0
@@ -169,18 +168,6 @@ class DedupTracker:
                 or content_id in self.legacy_ids
             )
 
-    def mark_as_fetched(self, url: str, source_key: str):
-        if not url:
-            return
-        content_id = generate_content_id(url)
-        with self._lock:
-            ids = self.source_ids.setdefault(source_key, set())
-            if content_id not in ids:
-                ids.add(content_id)
-                self.fetched_ids.add(content_id)
-                self.new_ids.add(content_id)
-                self._session_new_ids.add(content_id)
-
     def stage_source_snapshot(self, source_key: str, urls: Iterable[str]):
         """暂存非空源快照，实际替换在 save() 时完成。
         空列表或 None 不会覆盖旧快照。
@@ -209,7 +196,7 @@ class DedupTracker:
     def save(self):
         """原子保存快照到文件，完全替换旧文件。"""
         with self._lock:
-            if not self._pending_snapshots and not self.new_ids:
+            if not self._pending_snapshots:
                 logger.info("[DedupTracker] 没有新快照或记录需要保存")
                 return
             for source_key, ids in self._pending_snapshots.items():
@@ -234,7 +221,6 @@ class DedupTracker:
                 if os.path.exists(temp_path):
                     os.unlink(temp_path)
             with self._lock:
-                self.new_ids.clear()
                 self.legacy_ids.clear()
             stats = self.get_stats()
             logger.info(
@@ -250,7 +236,6 @@ class DedupTracker:
             self._pending_snapshots.clear()
             self._pending_snapshot_stats.clear()
             self.fetched_ids.clear()
-            self.new_ids.clear()
             self._session_new_ids.clear()
             self._session_snapshot_added = 0
             self._session_snapshot_removed = 0
