@@ -5,7 +5,23 @@
     <link>https://github.com/liusonwood/rss_ai_summarise</link>
     <description>由 AI 自动生成的文章全文摘要</description>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/liusonwood/SummaRSS/main/summary_feed.xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 02:57:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:39:54 +0000</lastBuildDate>
+    <item>
+      <title>AI 简报 - 9To5Mac - 2026-12-19</title>
+      <link>https://github.com/liusonwood/SummaRSS?item=9To5Mac-20261219023954</link>
+      <description>&lt;div&gt;&lt;p&gt;摘要生成失败：API 调用多次重试均告失败。&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">ai-summary-9To5Mac-20261219023954</guid>
+      <pubDate>Sat, 19 Dec 2026 02:39:54 +0000</pubDate>
+      <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
+    </item>
+    <item>
+      <title>AI 简报 - Ycombinator - 2026-12-19</title>
+      <link>https://github.com/liusonwood/SummaRSS?item=Ycombinator-20261219023954</link>
+      <description>&lt;div&gt;&lt;p&gt;摘要生成失败：API 调用多次重试均告失败。&lt;/p&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">ai-summary-Ycombinator-20261219023954</guid>
+      <pubDate>Sat, 19 Dec 2026 02:39:54 +0000</pubDate>
+      <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
+    </item>
     <item>
       <title>AI 简报 - 9To5Mac - 2026-12-18</title>
       <link>https://github.com/liusonwood/SummaRSS?item=9To5Mac-20261218025744</link>
@@ -188,22 +204,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;[苹果研发动态]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;彭博社 Mark Gurman 报道，苹果正研发一种以&lt;strong&gt;菌丝体&lt;/strong&gt;（蘑菇中的真菌纤维）为基础的人造皮革材料，可更直接地替代皮革，而非 TechWoven 的类尼龙纹理；现阶段目标是 &lt;strong&gt;iPhone 手机壳&lt;/strong&gt;，未来可能用于其他配件，但&lt;strong&gt;距离量产尚远&lt;/strong&gt;。&lt;/li&gt;&lt;li&gt;苹果 2023 年停用皮革壳并改用 FineWoven，后者因质感和耐用性失败；2025 年由 TechWoven 取代，表现有所改善，但不少消费者仍转向第三方皮革壳。新项目显示苹果仍在寻找兼顾皮革观感与环保属性的替代方案。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;[Apple Watch]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Series 12 搭载全新&lt;strong&gt;健康传感系统&lt;/strong&gt;，心率采集频率由以往机型（含 SE 3）的每 5 分钟一次提升至&lt;strong&gt;每 5 秒一次&lt;/strong&gt;，并新增综合近期活动、训练负荷、生命体征和睡眠评分的&lt;strong&gt;准备度评分&lt;/strong&gt;。苹果引用一项逾 1000 名参与者的研究称，其整体准确性在运动和日常活动中优于所有被测竞品可穿戴设备。&lt;/li&gt;&lt;li&gt;SE 3 定位入门，已具备全天候显示、睡眠呼吸暂停通知、温度感应及手腕轻弹、双指互点手势；续航 18 小时，低功耗模式 32 小时，支持 45 分钟从 0 充至 80%。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;[假日促销行情]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;亚马逊 AirPods Pro 3 回落至 &lt;strong&gt;149 美元&lt;/strong&gt;（原价 249 美元，优惠 100 美元）的历史低价；9 月发布的 AirPods 5 降至 &lt;strong&gt;89 美元&lt;/strong&gt;（原价 129 美元），创历史新低；AirPods Max 2 Silver (RED) 为 450 美元，同为历史低价。&lt;/li&gt;&lt;li&gt;Apple Watch SE 3 GPS 40mm/44mm 分别为 &lt;strong&gt;199/229 美元起&lt;/strong&gt;（原价 249/279 美元）；Series 12 GPS 42mm/46mm 为 &lt;strong&gt;299/349 美元起&lt;/strong&gt;（原价 399/449 美元），后两款标为历史低价。&lt;/li&gt;&lt;li&gt;13 英寸 M5 MacBook Air 16GB/1TB 为 1199 美元（原价 1599 美元），24GB/1TB 为 1399 美元（原价 1799 美元），15 英寸 16GB/1TB 为 1399 美元起（原价 1799 美元），均优惠 400 美元；新款 OLED iPad mini（A20 Pro）为 &lt;strong&gt;599 美元&lt;/strong&gt;（原价 699 美元），创历史低价。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;[独立应用]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Streamlined 提供高信息密度的系统风小组件，数据读取自系统日历、提醒事项和健康等默认应用：活动组件有 7 种尺寸，日历可展示当日日程及重叠，另有大都会艺术博物馆作品轮换、多时区时钟，以及可将多个组件合并的 Modular 组件。&lt;/li&gt;&lt;li&gt;该应用售价 &lt;strong&gt;4.99 美元一次性买断&lt;/strong&gt;，支持 iPhone、iPad 和 Apple Watch，需 iOS、iPadOS、watchOS 26 及以后版本，无广告、内购和追踪。&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</description>
       <guid isPermaLink="false">ai-summary-9To5Mac-20261207043718</guid>
       <pubDate>Mon, 07 Dec 2026 04:37:18 +0000</pubDate>
-      <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
-    </item>
-    <item>
-      <title>AI 简报 - Ycombinator - 2026-12-07</title>
-      <link>https://github.com/liusonwood/SummaRSS?item=Ycombinator-20261207043718</link>
-      <description>&lt;div&gt;&lt;p&gt;摘要生成失败：API 调用多次重试均告失败。&lt;/p&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">ai-summary-Ycombinator-20261207043718</guid>
-      <pubDate>Mon, 07 Dec 2026 04:37:18 +0000</pubDate>
-      <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
-    </item>
-    <item>
-      <title>AI 简报 - 9To5Mac - 2026-12-06</title>
-      <link>https://github.com/liusonwood/SummaRSS?item=9To5Mac-20261206042925</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;[2027 年苹果产品路线]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;MacBook Neo 2&lt;/strong&gt; 预计于 &lt;strong&gt;2 月或 3 月&lt;/strong&gt;发布，芯片由 A18 Pro 升至 A19 Pro，统一内存由 8GB 增至 12GB；由于现款上市不足一年，预计不会改变设计，但可能增加配色。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A19 iPad&lt;/strong&gt; 同样预计于 2 月或 3 月推出，现款 A16 芯片、6GB 内存将升级为 A19、8GB，从而支持 Siri AI 的核心体验，但无法在设备端运行最先进的语音模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;iPhone 18 与 18e&lt;/strong&gt; 预计春季发布：18e 可能以灵动岛取代刘海，18 的内存预计由 8GB 增至 9GB，并首次采用苹果 C2 调制解调器。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;iPhone Air 2&lt;/strong&gt; 为加入超广角摄像头而推迟至初代约 18 个月后，较可能在 &lt;strong&gt;4 月或 5 月&lt;/strong&gt;发布；预计配备均热板、A20 Pro 和约 3500mAh 电池，电池容量较初代增加约 11%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;11 英寸和 13 英寸 iPad Air&lt;/strong&gt; 预计 2027 年初换用 OLED；新 iPad Pro 预计同期加入均热板，芯片由 M5 升至 M6 或 M7，其中 M7 仅为作者基于供应链的个人判断。MacBook Air 则预计升至 M6，可能是 2028 年 OLED 改版前最后一次芯片更新。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;[隐私与数据安全]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;macOS 27.3 测试版&lt;/strong&gt;正在重做“完全磁盘访问”权限，可将应用限制为只能访问指定文件夹，而非开放整台 Mac；系统还会加入常驻的蓝色菜单栏指示器。文章将这一变化与 Meta Muse 等 AI agent 带来的风险联系起来。&lt;/li&gt;&lt;li&gt;数据经纪商档案可包含住址、历史地址、亲属关系、收入估算和房产价值，诈骗者可用这些信息提高“祖父母骗局”或假冒银行短信的可信度，并结合公开视频克隆声音。文章建议家庭约定&lt;strong&gt;紧急安全口令&lt;/strong&gt;；自行申请删除资料虽然免费，但档案会随新记录重建，需要反复操作。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;[企业 AI 与 FileMaker]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Claris 已开放 &lt;strong&gt;FileMaker Agentic Development Kit 早期访问&lt;/strong&gt;。开发者可将 Claude Code、Cursor 或 Codex 接入 FileMaker 项目，让 AI agent 直接读写文件，创建或修改数据库、布局和脚本，并构建原生 FileMaker 布局或 Web Viewer 中的界面。&lt;/li&gt;&lt;li&gt;数据库、用户认证、角色权限、审计日志及备份恢复仍由 FileMaker 平台提供，agent 无需另建服务器或登录系统；改动以可读的 FileMaker 脚本和布局呈现，开发者可在发布前审查。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;[HomeView 使用体验]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;苹果首款智能家居显示屏 HomeView 的模块化界面一次只能显示 &lt;strong&gt;4 个小组件&lt;/strong&gt;，且仅支持小尺寸；网格本可容纳中尺寸组件，或在一个小组件位置放置两个 iPhone 锁屏尺寸组件，但系统均未开放。家庭模块化界面最多可放 9 个小组件，但仅限家庭 App。&lt;/li&gt;&lt;li&gt;HomeView 依赖 iPhone，手机不可用或无法连接时，&lt;strong&gt;第三方组件会全部消失&lt;/strong&gt;，即使设备自带 64GB 存储。作者认为其硬件概念可取，但软件的信息密度和独立性不足，目前主要将其用作数码相框。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;[价格与促销]&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;12 月 5 日更新&lt;/strong&gt;：AirPods 5 的 &lt;strong&gt;99 美元&lt;/strong&gt;历史低价已结束，价格已经回升。文中仍列出 AirPods Pro 3 为 &lt;strong&gt;199 美元&lt;/strong&gt;（原价 249 美元），Silver (RED) AirPods Max 2 为 &lt;strong&gt;450 美元&lt;/strong&gt;（原价 500 美元），AirTag 2 四件装为 &lt;strong&gt;79 美元&lt;/strong&gt;（原价 99 美元）。&lt;/li&gt;&lt;li&gt;13 英寸 M5 MacBook Air 16GB/1TB 版为 &lt;strong&gt;1,199 美元&lt;/strong&gt;（原价 1,599 美元），15 英寸 16GB/1TB 版为 &lt;strong&gt;1,399 美元起&lt;/strong&gt;（原价 1,799 美元），均优惠 400 美元且标注仍可购买；14 英寸 M6 MacBook Pro 16GB/1TB 为 &lt;strong&gt;1,749 美元&lt;/strong&gt;（原价 1,999 美元），创历史低价。&lt;/li&gt;&lt;li&gt;OLED iPad mini（A20 Pro）为 &lt;strong&gt;599 美元&lt;/strong&gt;（原价 699 美元），但库存时有时无；11 英寸 M5 iPad Pro 1TB 为 &lt;strong&gt;1,499 美元&lt;/strong&gt;（原价 1,799 美元）。&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">ai-summary-9To5Mac-20261206042925</guid>
-      <pubDate>Sun, 06 Dec 2026 04:29:25 +0000</pubDate>
       <dc:creator>moonshotai/kimi-k3.1-pro</dc:creator>
     </item>
   </channel>
